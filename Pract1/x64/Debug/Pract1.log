@@ -1,0 +1,50 @@
+﻿  Pract1.cpp
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(15,5): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(16,9): error C2065: mov: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(16,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(16,13): error C2065: eax: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(17,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "mov"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(17,9): error C2065: mov: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(17,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "ebx"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(17,13): error C2065: ebx: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(18,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "sub"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(18,9): error C2065: sub: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(18,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(18,13): error C2065: eax: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(18,18): error C2065: ebx: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(19,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "mox"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(19,9): error C2065: mox: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(19,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "ecx"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(19,13): error C2065: ecx: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(19,18): error C2065: eax: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(20,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "shl"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(20,9): error C2065: shl: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(20,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(20,13): error C2065: eax: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(21,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "add"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(21,9): error C2065: add: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(21,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(21,13): error C2065: eax: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(21,18): error C2065: ecx: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(22,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "mov"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(22,9): error C2065: mov: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(22,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "ebx"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(22,13): error C2065: ebx: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(23,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "shl"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(23,9): error C2065: shl: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(23,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "ebx"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(23,13): error C2065: ebx: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(24,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "sub"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(24,9): error C2065: sub: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(24,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(24,13): error C2065: eax: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(24,18): error C2065: ebx: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(25,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "add"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(25,9): error C2065: add: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(25,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(25,13): error C2065: eax: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(26,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "mov"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(26,9): error C2065: mov: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(26,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "X"
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(26,16): error C2065: eax: необъявленный идентификатор
+C:\Users\Alena\source\repos\Pract1\Pract1\Pract1.cpp(27,5): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
